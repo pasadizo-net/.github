@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E1B4B"/><stop offset="1" stop-color="#0B1022"/></linearGradient>
+    <radialGradient id="sglow" cx="640" cy="250" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFB347" stop-opacity="0.18"/><stop offset="1" stop-color="#FFB347" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#sbg)"/>
+  <rect width="1280" height="640" fill="url(#sglow)"/>
+  <g transform="translate(530 70) scale(0.4297)"><svg viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0B1022"/>
+    </linearGradient>
+    <radialGradient id="light" cx="256" cy="300" r="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE2A8"/>
+      <stop offset="0.45" stop-color="#FFB347"/>
+      <stop offset="1" stop-color="#FFB347" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB347" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFB347" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- light at the end of the passage -->
+  <circle cx="256" cy="300" r="110" fill="url(#light)"/>
+  <!-- floor converging to the light -->
+  <path d="M120 440 L214 352 L298 352 L392 440 Z" fill="url(#floor)" opacity="0.55"/>
+  <!-- three arches, far to near -->
+  <path d="M214 352 V300 A42 42 0 0 1 298 300 V352" fill="none" stroke="#FFE2A8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 394 V282 A86 86 0 0 1 342 282 V394" fill="none" stroke="#C7D2FE" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 440 V262 A136 136 0 0 1 392 262 V440" fill="none" stroke="#E0E7FF" stroke-width="18" stroke-linecap="round"/>
+  </svg></g>
+  <text x="640" y="400" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="-1">Pasadizo</text>
+  <text x="640" y="462" text-anchor="middle" fill="#C7D2FE" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32">A secret passage for your whole network</text>
+  <text x="640" y="520" text-anchor="middle" fill="#FFB347" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="500">Load balancing · Fallback · Hysteria2 pools · Metrics</text>
+  <text x="640" y="598" text-anchor="middle" fill="#64748B" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17">github.com/pasadizo-net/pasadizo · derived from sing-box, not affiliated</text>
+</svg>

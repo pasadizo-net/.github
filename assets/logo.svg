@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Pasadizo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0B1022"/>
+    </linearGradient>
+    <radialGradient id="light" cx="256" cy="300" r="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE2A8"/>
+      <stop offset="0.45" stop-color="#FFB347"/>
+      <stop offset="1" stop-color="#FFB347" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB347" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFB347" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- light at the end of the passage -->
+  <circle cx="256" cy="300" r="110" fill="url(#light)"/>
+  <!-- floor converging to the light -->
+  <path d="M120 440 L214 352 L298 352 L392 440 Z" fill="url(#floor)" opacity="0.55"/>
+  <!-- three arches, far to near -->
+  <path d="M214 352 V300 A42 42 0 0 1 298 300 V352" fill="none" stroke="#FFE2A8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 394 V282 A86 86 0 0 1 342 282 V394" fill="none" stroke="#C7D2FE" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <path d="M120 440 V262 A136 136 0 0 1 392 262 V440" fill="none" stroke="#E0E7FF" stroke-width="18" stroke-linecap="round"/>
+</svg>
